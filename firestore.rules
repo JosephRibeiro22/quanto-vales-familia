@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function logged() {return request.auth != null;}
+  function room(r) {return get(/databases/$(database)/documents/rooms/$(r)).data;}
+  function member(r) {return logged() && exists(/databases/$(database)/documents/rooms/$(r)/players/$(request.auth.uid));}
+  match /rooms/{r} {
+   allow create: if logged() && request.resource.data.host == request.auth.uid && request.resource.data.phase == 'lobby';
+   allow get: if logged();
+   allow list, delete: if false;
+   allow update: if member(r) && (resource.data.host == request.auth.uid || resource.data.reader == request.auth.uid) && request.resource.data.host == resource.data.host;
+   match /players/{p} {
+    allow get, list: if member(r);
+    allow create: if logged() && request.auth.uid == p && room(r).phase == 'lobby' && request.resource.data.score == 0;
+    allow update: if member(r) && room(r).reader == request.auth.uid && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['score']) && request.resource.data.score >= resource.data.score && request.resource.data.score <= resource.data.score + 10;
+    allow delete: if false;
+   }
+   match /secrets/{s} {
+    allow get: if member(r) && resource.data.reader == request.auth.uid;
+    allow list, delete, update: if false;
+    allow create: if member(r) && room(r).reader == request.auth.uid && request.resource.data.reader == request.auth.uid;
+   }
+  }
+ }
+}
