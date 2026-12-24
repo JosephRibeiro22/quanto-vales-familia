@@ -1,1802 +1,902 @@
 [
   {
-    "id": "QV-L001-001",
+    "id": "QV100-001",
     "faixa": "6-9",
-    "nivel": "1",
+    "nivel": 1,
     "tipo": "conhecimento",
-    "pista": "Animais de casa",
+    "pista": "Animais e natureza",
     "pergunta": "Que animal mia?",
     "resposta": "Gato"
   },
   {
-    "id": "QV-L001-002",
+    "id": "QV100-002",
     "faixa": "6-9",
-    "nivel": "8",
+    "nivel": 2,
     "tipo": "conhecimento",
-    "pista": "No céu",
-    "pergunta": "Que estrela ilumina a Terra durante o dia?",
-    "resposta": "Sol"
+    "pista": "Animais e natureza",
+    "pergunta": "Que animal dá lã?",
+    "resposta": "Ovelha"
   },
   {
-    "id": "QV-L001-003",
+    "id": "QV100-003",
     "faixa": "6-9",
-    "nivel": "2",
+    "nivel": 3,
     "tipo": "conhecimento",
-    "pista": "Os sentidos",
-    "pergunta": "Que parte do corpo usamos para ouvir?",
-    "resposta": "Ouvidos"
-  },
-  {
-    "id": "QV-L001-004",
-    "faixa": "6-9",
-    "nivel": "5",
-    "tipo": "conhecimento",
-    "pista": "Viagens",
-    "pergunta": "Que veículo anda sobre carris?",
-    "resposta": "Comboio"
-  },
-  {
-    "id": "QV-L001-005",
-    "faixa": "6-9",
-    "nivel": "9",
-    "tipo": "conhecimento",
-    "pista": "Animais pequenos",
+    "pista": "Animais e natureza",
     "pergunta": "Quantas patas tem uma aranha?",
     "resposta": "Oito"
   },
   {
-    "id": "QV-L001-006",
+    "id": "QV100-004",
     "faixa": "6-9",
-    "nivel": "4",
+    "nivel": 4,
     "tipo": "conhecimento",
-    "pista": "Calendário",
-    "pergunta": "Quantos dias tem uma semana?",
-    "resposta": "Sete"
+    "pista": "Animais e natureza",
+    "pergunta": "Que inseto produz mel?",
+    "resposta": "Abelha"
   },
   {
-    "id": "QV-L001-007",
+    "id": "QV100-005",
     "faixa": "6-9",
-    "nivel": "3",
+    "nivel": 5,
     "tipo": "conhecimento",
-    "pista": "Natureza",
-    "pergunta": "Como se chama a água que cai das nuvens em gotas?",
-    "resposta": "Chuva"
+    "pista": "Animais e natureza",
+    "pergunta": "Como se chama a transformação de lagarta em borboleta?",
+    "resposta": "Metamorfose"
   },
   {
-    "id": "QV-L001-008",
+    "id": "QV100-006",
     "faixa": "6-9",
-    "nivel": "10",
-    "tipo": "raciocinio",
-    "pista": "Doces",
-    "pergunta": "Tens 5 rebuçados e comes 2. Quantos sobram?",
-    "resposta": "3"
-  },
-  {
-    "id": "QV-L001-009",
-    "faixa": "6-9",
-    "nivel": "6",
-    "tipo": "raciocinio",
-    "pista": "Objetos do dia a dia",
-    "pergunta": "Que objeto de mobiliário tem um tampo horizontal, é usado para servir refeições e costuma ter pernas de apoio?",
-    "resposta": "Mesa"
-  },
-  {
-    "id": "QV-L001-010",
-    "faixa": "6-9",
-    "nivel": "7",
-    "tipo": "raciocinio",
-    "pista": "Números",
-    "pergunta": "Há 3 pares de sapatos. Quantos sapatos são?",
-    "resposta": "6"
-  },
-  {
-    "id": "QV-L001-011",
-    "faixa": "10-13",
-    "nivel": "5",
+    "nivel": 6,
     "tipo": "conhecimento",
-    "pista": "Planeta azul",
-    "pergunta": "Qual é o maior oceano da Terra?",
-    "resposta": "Pacífico"
-  },
-  {
-    "id": "QV-L001-012",
-    "faixa": "10-13",
-    "nivel": "3",
-    "tipo": "conhecimento",
-    "pista": "Instrumentos",
-    "pergunta": "Quantas cordas tem uma guitarra clássica padrão?",
-    "resposta": "6"
-  },
-  {
-    "id": "QV-L001-013",
-    "faixa": "10-13",
-    "nivel": "4",
-    "tipo": "conhecimento",
-    "pista": "Espaço",
-    "pergunta": "Qual é o planeta mais próximo do Sol?",
-    "resposta": "Mercúrio"
-  },
-  {
-    "id": "QV-L001-014",
-    "faixa": "10-13",
-    "nivel": "8",
-    "tipo": "conhecimento",
-    "pista": "Criaturas surpreendentes",
-    "pergunta": "Que mamífero põe ovos e tem bico parecido com o de um pato?",
-    "resposta": "Ornitorrinco"
-  },
-  {
-    "id": "QV-L001-015",
-    "faixa": "10-13",
-    "nivel": "2",
-    "tipo": "conhecimento",
-    "pista": "História",
-    "pergunta": "Em que país ficam as pirâmides de Gizé?",
-    "resposta": "Egito"
-  },
-  {
-    "id": "QV-L001-016",
-    "faixa": "10-13",
-    "nivel": "1",
-    "tipo": "conhecimento",
-    "pista": "Corpo humano",
-    "pergunta": "Que órgão bombeia o sangue?",
-    "resposta": "Coração"
-  },
-  {
-    "id": "QV-L001-017",
-    "faixa": "10-13",
-    "nivel": "9",
-    "tipo": "conhecimento",
-    "pista": "Internet",
-    "pergunta": "O que significa WWW?",
-    "resposta": "World Wide Web"
-  },
-  {
-    "id": "QV-L001-018",
-    "faixa": "10-13",
-    "nivel": "10",
-    "tipo": "raciocinio",
-    "pista": "Corrida",
-    "pergunta": "Ultrapassas o segundo classificado. Em que posição ficas?",
-    "resposta": "Segundo"
-  },
-  {
-    "id": "QV-L001-019",
-    "faixa": "10-13",
-    "nivel": "6",
-    "tipo": "raciocinio",
-    "pista": "Horas",
-    "pergunta": "Quantos minutos vão das 15h45 às 17h00?",
-    "resposta": "75"
-  },
-  {
-    "id": "QV-L001-020",
-    "faixa": "10-13",
-    "nivel": "7",
-    "tipo": "raciocinio",
-    "pista": "Rasteira",
-    "pergunta": "Se tens 3 maçãs e tiras 2, com quantas ficas?",
-    "resposta": "2"
-  },
-  {
-    "id": "QV-L001-021",
-    "faixa": "14+",
-    "nivel": "2",
-    "tipo": "conhecimento",
-    "pista": "Cinema",
-    "pergunta": "Quem realizou Titanic (1997)?",
-    "resposta": "James Cameron"
-  },
-  {
-    "id": "QV-L001-022",
-    "faixa": "14+",
-    "nivel": "3",
-    "tipo": "conhecimento",
-    "pista": "Literatura",
-    "pergunta": "Quem escreveu Os Lusíadas?",
-    "resposta": "Luís de Camões"
-  },
-  {
-    "id": "QV-L001-023",
-    "faixa": "14+",
-    "nivel": "3",
-    "tipo": "conhecimento",
-    "pista": "Espaço",
-    "pergunta": "Em que ano ocorreu a primeira alunagem tripulada?",
-    "resposta": "1969"
-  },
-  {
-    "id": "QV-L001-024",
-    "faixa": "14+",
-    "nivel": "2",
-    "tipo": "conhecimento",
-    "pista": "Química",
-    "pergunta": "Que elemento tem símbolo Au?",
-    "resposta": "Ouro"
-  },
-  {
-    "id": "QV-L001-025",
-    "faixa": "14+",
-    "nivel": "4",
-    "tipo": "conhecimento",
-    "pista": "Países",
-    "pergunta": "Qual é o menor Estado soberano do mundo em área?",
-    "resposta": "Vaticano"
-  },
-  {
-    "id": "QV-L001-026",
-    "faixa": "14+",
-    "nivel": "3",
-    "tipo": "conhecimento",
-    "pista": "História",
-    "pergunta": "Em que ano caiu o Muro de Berlim?",
-    "resposta": "1989"
-  },
-  {
-    "id": "QV-L001-027",
-    "faixa": "14+",
-    "nivel": "4",
-    "tipo": "conhecimento",
-    "pista": "Anatomia",
-    "pergunta": "Quantos ossos tem tipicamente um adulto?",
-    "resposta": "206"
-  },
-  {
-    "id": "QV-L001-028",
-    "faixa": "14+",
-    "nivel": "6",
-    "tipo": "conhecimento",
-    "pista": "Física",
-    "pergunta": "Quem formulou a relatividade geral?",
-    "resposta": "Albert Einstein"
-  },
-  {
-    "id": "QV-L001-029",
-    "faixa": "14+",
-    "nivel": "4",
-    "tipo": "conhecimento",
-    "pista": "Pintura",
-    "pergunta": "Quem pintou A Noite Estrelada?",
-    "resposta": "Vincent van Gogh"
-  },
-  {
-    "id": "QV-L001-030",
-    "faixa": "14+",
-    "nivel": "3",
-    "tipo": "conhecimento",
-    "pista": "Geografia",
-    "pergunta": "Qual é o maior deserto do mundo, incluindo os polares?",
-    "resposta": "Antártida"
-  },
-  {
-    "id": "QV-L001-031",
-    "faixa": "14+",
-    "nivel": "1",
-    "tipo": "conhecimento",
-    "pista": "Portugal",
-    "pergunta": "Em que ano ocorreu a Revolução dos Cravos?",
-    "resposta": "1974"
-  },
-  {
-    "id": "QV-L001-032",
-    "faixa": "14+",
-    "nivel": "6",
-    "tipo": "conhecimento",
-    "pista": "Eletricidade",
-    "pergunta": "Qual é a unidade SI de resistência elétrica?",
-    "resposta": "Ohm"
-  },
-  {
-    "id": "QV-L001-033",
-    "faixa": "14+",
-    "nivel": "5",
-    "tipo": "conhecimento",
-    "pista": "Livros",
-    "pergunta": "Quem escreveu Cem Anos de Solidão?",
-    "resposta": "Gabriel García Márquez"
-  },
-  {
-    "id": "QV-L001-034",
-    "faixa": "14+",
-    "nivel": "7",
-    "tipo": "conhecimento",
-    "pista": "Energia",
-    "pergunta": "Que processo nuclear alimenta as estrelas da sequência principal?",
-    "resposta": "Fusão nuclear"
-  },
-  {
-    "id": "QV-L001-035",
-    "faixa": "14+",
-    "nivel": "5",
-    "tipo": "conhecimento",
-    "pista": "História ibérica",
-    "pergunta": "Que tratado foi assinado em 1494 entre Portugal e Castela?",
-    "resposta": "Tratado de Tordesilhas"
-  },
-  {
-    "id": "QV-L001-036",
-    "faixa": "14+",
-    "nivel": "6",
-    "tipo": "conhecimento",
-    "pista": "Planetas",
-    "pergunta": "Que planeta tem um dia sideral mais longo que o seu ano?",
-    "resposta": "Vénus"
-  },
-  {
-    "id": "QV-L001-037",
-    "faixa": "14+",
-    "nivel": "2",
-    "tipo": "conhecimento",
-    "pista": "Capitais",
-    "pergunta": "Qual é a capital do Canadá?",
-    "resposta": "Otava"
-  },
-  {
-    "id": "QV-L001-038",
-    "faixa": "14+",
-    "nivel": "2",
-    "tipo": "conhecimento",
-    "pista": "Música",
-    "pergunta": "Que grupo britânico lançou o álbum Abbey Road?",
-    "resposta": "The Beatles"
-  },
-  {
-    "id": "QV-L001-039",
-    "faixa": "14+",
-    "nivel": "3",
-    "tipo": "conhecimento",
-    "pista": "Pintura",
-    "pergunta": "Que artista pintou Guernica?",
-    "resposta": "Pablo Picasso"
-  },
-  {
-    "id": "QV-L001-040",
-    "faixa": "14+",
-    "nivel": "4",
-    "tipo": "conhecimento",
-    "pista": "Literatura",
-    "pergunta": "Quem escreveu Dom Quixote?",
-    "resposta": "Miguel de Cervantes"
-  },
-  {
-    "id": "QV-L001-041",
-    "faixa": "14+",
-    "nivel": "1",
-    "tipo": "conhecimento",
-    "pista": "Cinema",
-    "pergunta": "Que filme de animação da Pixar tem um cowboy chamado Woody?",
-    "resposta": "Toy Story"
-  },
-  {
-    "id": "QV-L001-042",
-    "faixa": "14+",
-    "nivel": "1",
-    "tipo": "conhecimento",
-    "pista": "Jogos",
-    "pergunta": "Num baralho tradicional de 52 cartas, quantos naipes existem?",
-    "resposta": "Quatro"
-  },
-  {
-    "id": "QV-L001-043",
-    "faixa": "14+",
-    "nivel": "2",
-    "tipo": "conhecimento",
-    "pista": "Natureza",
-    "pergunta": "Qual é o nome do processo pelo qual as plantas usam luz para produzir matéria orgânica?",
-    "resposta": "Fotossíntese"
-  },
-  {
-    "id": "QV-L001-044",
-    "faixa": "14+",
-    "nivel": "5",
-    "tipo": "conhecimento",
-    "pista": "Biologia",
-    "pergunta": "Que molécula transporta a informação genética na maioria dos seres vivos?",
-    "resposta": "ADN"
-  },
-  {
-    "id": "QV-L001-045",
-    "faixa": "14+",
-    "nivel": "6",
-    "tipo": "conhecimento",
-    "pista": "Física",
-    "pergunta": "Qual é a unidade SI de frequência?",
-    "resposta": "Hertz"
-  },
-  {
-    "id": "QV-L001-046",
-    "faixa": "14+",
-    "nivel": "3",
-    "tipo": "conhecimento",
-    "pista": "Química",
-    "pergunta": "Qual é o símbolo químico do sódio?",
-    "resposta": "Na"
-  },
-  {
-    "id": "QV-L001-047",
-    "faixa": "14+",
-    "nivel": "7",
-    "tipo": "conhecimento",
-    "pista": "Segredos da Terra",
-    "pergunta": "Como se chama uma rocha ígnea formada pelo arrefecimento da lava à superfície?",
-    "resposta": "Rocha ígnea extrusiva (vulcânica)"
-  },
-  {
-    "id": "QV-L001-048",
-    "faixa": "14+",
-    "nivel": "5",
-    "tipo": "conhecimento",
-    "pista": "Oceanos",
-    "pergunta": "Que corrente oceânica quente influencia o clima do Atlântico Norte?",
-    "resposta": "Corrente do Golfo"
-  },
-  {
-    "id": "QV-L001-049",
-    "faixa": "14+",
-    "nivel": "1",
-    "tipo": "conhecimento",
-    "pista": "Mistérios do mar",
-    "pergunta": "Que animal marinho possui três corações?",
-    "resposta": "Polvo"
-  },
-  {
-    "id": "QV-L001-050",
-    "faixa": "14+",
-    "nivel": "4",
-    "tipo": "conhecimento",
-    "pista": "História",
-    "pergunta": "Que civilização construiu Machu Picchu?",
-    "resposta": "Inca"
-  },
-  {
-    "id": "QV-L001-051",
-    "faixa": "14+",
-    "nivel": "1",
-    "tipo": "conhecimento",
-    "pista": "Arquitetura",
-    "pergunta": "Em que cidade se encontra a Sagrada Família de Gaudí?",
-    "resposta": "Barcelona"
-  },
-  {
-    "id": "QV-L001-052",
-    "faixa": "14+",
-    "nivel": "4",
-    "tipo": "conhecimento",
-    "pista": "Tecnologia",
-    "pergunta": "Que linguagem é usada principalmente para estruturar páginas Web?",
-    "resposta": "HTML"
-  },
-  {
-    "id": "QV-L001-053",
-    "faixa": "14+",
-    "nivel": "3",
-    "tipo": "conhecimento",
-    "pista": "Computadores",
-    "pergunta": "O que significa CPU?",
-    "resposta": "Unidade central de processamento"
-  },
-  {
-    "id": "QV-L001-054",
-    "faixa": "14+",
-    "nivel": "7",
-    "tipo": "conhecimento",
-    "pista": "Fotografia",
-    "pergunta": "Que componente da objetiva regula a abertura por onde entra a luz numa câmara fotográfica?",
-    "resposta": "Diafragma"
-  },
-  {
-    "id": "QV-L001-055",
-    "faixa": "14+",
-    "nivel": "1",
-    "tipo": "conhecimento",
-    "pista": "Matemática",
-    "pergunta": "Como se chama um polígono de oito lados?",
-    "resposta": "Octógono"
-  },
-  {
-    "id": "QV-L001-056",
-    "faixa": "14+",
-    "nivel": "6",
-    "tipo": "conhecimento",
-    "pista": "Geometria",
-    "pergunta": "Qual é a soma dos ângulos internos de um triângulo plano?",
-    "resposta": "180 graus"
-  },
-  {
-    "id": "QV-L001-057",
-    "faixa": "14+",
-    "nivel": "2",
-    "tipo": "conhecimento",
-    "pista": "Desporto",
-    "pergunta": "Em que modalidade se usa um volante, também chamado pena?",
-    "resposta": "Badminton"
-  },
-  {
-    "id": "QV-L001-058",
-    "faixa": "14+",
-    "nivel": "7",
-    "tipo": "conhecimento",
-    "pista": "Desporto",
-    "pergunta": "Quantos sets é necessário vencer para ganhar um encontro masculino à melhor de cinco sets no ténis?",
-    "resposta": "Três"
-  },
-  {
-    "id": "QV-L001-059",
-    "faixa": "14+",
-    "nivel": "1",
-    "tipo": "conhecimento",
-    "pista": "Culinária",
-    "pergunta": "Qual é o ingrediente principal do guacamole?",
-    "resposta": "Abacate"
-  },
-  {
-    "id": "QV-L001-060",
-    "faixa": "14+",
-    "nivel": "2",
-    "tipo": "conhecimento",
-    "pista": "Alimentos",
-    "pergunta": "De que cereal é feito tradicionalmente o risoto?",
-    "resposta": "Arroz"
-  },
-  {
-    "id": "QV-L001-061",
-    "faixa": "14+",
-    "nivel": "9",
-    "tipo": "conhecimento",
-    "pista": "Origens das palavras",
-    "pergunta": "De que língua deriva a palavra portuguesa janela?",
-    "resposta": "Latim"
-  },
-  {
-    "id": "QV-L001-062",
-    "faixa": "14+",
-    "nivel": "4",
-    "tipo": "conhecimento",
-    "pista": "Mitologia",
-    "pergunta": "Na mitologia grega, quem era o deus do mar?",
-    "resposta": "Posídon"
-  },
-  {
-    "id": "QV-L001-063",
-    "faixa": "14+",
-    "nivel": "10",
-    "tipo": "conhecimento",
-    "pista": "Mitologia",
-    "pergunta": "Que figura da mitologia grega tinha serpentes em vez de cabelos?",
-    "resposta": "Medusa"
-  },
-  {
-    "id": "QV-L001-064",
-    "faixa": "14+",
-    "nivel": "6",
-    "tipo": "conhecimento",
-    "pista": "Exploração",
-    "pergunta": "Que navegador português comandou a armada que chegou à Índia por via marítima em 1498?",
-    "resposta": "Vasco da Gama"
-  },
-  {
-    "id": "QV-L001-065",
-    "faixa": "14+",
-    "nivel": "5",
-    "tipo": "conhecimento",
-    "pista": "História",
-    "pergunta": "Qual foi o nome do primeiro satélite artificial da Terra?",
-    "resposta": "Sputnik 1"
-  },
-  {
-    "id": "QV-L001-066",
-    "faixa": "14+",
-    "nivel": "5",
-    "tipo": "conhecimento",
-    "pista": "Espaço",
-    "pergunta": "Que missão levou os primeiros seres humanos à superfície lunar?",
-    "resposta": "Apollo 11"
-  },
-  {
-    "id": "QV-L001-067",
-    "faixa": "14+",
-    "nivel": "5",
-    "tipo": "conhecimento",
-    "pista": "Astronomia",
-    "pergunta": "Como se chama a galáxia que contém o Sistema Solar?",
-    "resposta": "Via Láctea"
-  },
-  {
-    "id": "QV-L001-068",
-    "faixa": "14+",
-    "nivel": "10",
-    "tipo": "conhecimento",
-    "pista": "Astronomia",
-    "pergunta": "Que tipo de objeto é o Sol?",
-    "resposta": "Estrela"
-  },
-  {
-    "id": "QV-L001-069",
-    "faixa": "14+",
-    "nivel": "6",
-    "tipo": "conhecimento",
-    "pista": "Natureza",
-    "pergunta": "Que gás constitui a maior parte da atmosfera terrestre?",
-    "resposta": "Azoto"
-  },
-  {
-    "id": "QV-L001-070",
-    "faixa": "14+",
-    "nivel": "7",
-    "tipo": "conhecimento",
-    "pista": "Saúde",
-    "pergunta": "Que vitamina é sintetizada na pele com exposição à radiação UVB?",
-    "resposta": "Vitamina D"
-  },
-  {
-    "id": "QV-L001-071",
-    "faixa": "14+",
-    "nivel": "10",
-    "tipo": "conhecimento",
-    "pista": "Corpo humano",
-    "pergunta": "Qual é o nome do osso da coxa?",
-    "resposta": "Fémur"
-  },
-  {
-    "id": "QV-L001-072",
-    "faixa": "14+",
-    "nivel": "7",
-    "tipo": "conhecimento",
-    "pista": "Geografia",
-    "pergunta": "Que estreito separa a Europa de África junto a Espanha e Marrocos?",
-    "resposta": "Gibraltar"
-  },
-  {
-    "id": "QV-L001-073",
-    "faixa": "14+",
-    "nivel": "8",
-    "tipo": "conhecimento",
-    "pista": "História da ciência",
-    "pergunta": "Quem propôs a seleção natural juntamente com Alfred Russel Wallace?",
-    "resposta": "Charles Darwin"
-  },
-  {
-    "id": "QV-L001-074",
-    "faixa": "14+",
-    "nivel": "7",
-    "tipo": "conhecimento",
-    "pista": "Artes",
-    "pergunta": "Que técnica cria imagens a partir de pequenas peças de pedra ou vidro?",
-    "resposta": "Mosaico"
-  },
-  {
-    "id": "QV-L001-075",
-    "faixa": "14+",
-    "nivel": "3",
-    "tipo": "conhecimento",
-    "pista": "Música",
-    "pergunta": "Quantas linhas tem uma pauta musical convencional?",
-    "resposta": "Cinco"
-  },
-  {
-    "id": "QV-L001-076",
-    "faixa": "14+",
-    "nivel": "10",
-    "tipo": "conhecimento",
-    "pista": "Cinema e música",
-    "pergunta": "Quem compôs a banda sonora do filme Star Wars original, lançado em 1977?",
-    "resposta": "John Williams"
-  },
-  {
-    "id": "QV-L001-077",
-    "faixa": "14+",
-    "nivel": "8",
-    "tipo": "raciocinio",
-    "pista": "Probabilidades",
-    "pergunta": "Numa moeda equilibrada, qual é a probabilidade de sair cara num lançamento?",
-    "resposta": "1/2"
-  },
-  {
-    "id": "QV-L001-078",
-    "faixa": "14+",
-    "nivel": "8",
-    "tipo": "raciocinio",
-    "pista": "Lógica",
-    "pergunta": "Se todos os A são B e todos os B são C, todos os A são C?",
-    "resposta": "Sim"
-  },
-  {
-    "id": "QV-L001-079",
-    "faixa": "14+",
-    "nivel": "9",
-    "tipo": "raciocinio",
-    "pista": "Padrões e números",
-    "pergunta": "Numa sequência em que cada termo é o dobro do anterior, começando em 2, quais são os cinco primeiros termos?",
-    "resposta": "2, 4, 8, 16, 32"
-  },
-  {
-    "id": "QV-L001-080",
-    "faixa": "14+",
-    "nivel": "9",
-    "tipo": "raciocinio",
-    "pista": "Padrões e números",
-    "pergunta": "Na sequência de Fibonacci que começa em 1, 1, e em que cada termo seguinte é a soma dos dois anteriores, qual é o sexto termo?",
-    "resposta": "8"
-  },
-  {
-    "id": "QV-L001-081",
-    "faixa": "14+",
-    "nivel": "8",
-    "tipo": "raciocinio",
-    "pista": "Geometria",
-    "pergunta": "Um quadrado tem lado de 9 cm. Qual é o seu perímetro?",
-    "resposta": "36 cm"
-  },
-  {
-    "id": "QV-L001-082",
-    "faixa": "14+",
-    "nivel": "8",
-    "tipo": "raciocinio",
-    "pista": "Geometria",
-    "pergunta": "Um retângulo mede 7 cm por 4 cm. Qual é a área?",
-    "resposta": "28 cm²"
-  },
-  {
-    "id": "QV-L001-083",
-    "faixa": "14+",
-    "nivel": "9",
-    "tipo": "raciocinio",
-    "pista": "Frações",
-    "pergunta": "Qual é metade de três quartos?",
-    "resposta": "3/8"
-  },
-  {
-    "id": "QV-L001-084",
-    "faixa": "14+",
-    "nivel": "8",
-    "tipo": "raciocinio",
-    "pista": "Porcentagens",
-    "pergunta": "Quanto é 15% de 200?",
-    "resposta": "30"
-  },
-  {
-    "id": "QV-L001-085",
-    "faixa": "14+",
-    "nivel": "9",
-    "tipo": "raciocinio",
-    "pista": "Divisibilidade",
-    "pergunta": "Qual é o menor múltiplo positivo comum de 6 e 8?",
-    "resposta": "24"
-  },
-  {
-    "id": "QV-L001-086",
-    "faixa": "14+",
-    "nivel": "8",
-    "tipo": "raciocinio",
-    "pista": "Números",
-    "pergunta": "Qual é o único número primo par?",
-    "resposta": "2"
-  },
-  {
-    "id": "QV-L001-087",
-    "faixa": "14+",
-    "nivel": "9",
-    "tipo": "raciocinio",
-    "pista": "Conjuntos",
-    "pergunta": "Há 10 pessoas: 6 gostam de chá, 7 de café e todas gostam de pelo menos um. Quantas gostam dos dois?",
-    "resposta": "3"
-  },
-  {
-    "id": "QV-L001-088",
-    "faixa": "14+",
-    "nivel": "8",
-    "tipo": "raciocinio",
-    "pista": "Rasteira",
-    "pergunta": "Um médico dá-te três comprimidos e diz para tomares um de meia em meia hora. Quanto tempo passa entre o primeiro e o último?",
-    "resposta": "Uma hora"
-  },
-  {
-    "id": "QV-L001-089",
-    "faixa": "14+",
-    "nivel": "9",
-    "tipo": "raciocinio",
-    "pista": "Lógica",
-    "pergunta": "Se ontem foi terça-feira, que dia será depois de amanhã?",
-    "resposta": "Sexta-feira"
-  },
-  {
-    "id": "QV-L001-090",
-    "faixa": "14+",
-    "nivel": "1",
-    "tipo": "raciocinio",
-    "pista": "Calendário",
-    "pergunta": "Quantos meses do ano têm pelo menos 28 dias?",
-    "resposta": "Doze"
-  },
-  {
-    "id": "QV-L001-091",
-    "faixa": "14+",
-    "nivel": "10",
-    "tipo": "raciocinio",
-    "pista": "Probabilidades",
-    "pergunta": "Ao lançar um dado comum de seis faces, qual é a probabilidade de sair um número par?",
-    "resposta": "1/2"
-  },
-  {
-    "id": "QV-L001-092",
-    "faixa": "14+",
-    "nivel": "10",
-    "tipo": "raciocinio",
-    "pista": "Raciocínio",
-    "pergunta": "Um comboio percorre 120 km em 2 horas a velocidade constante. Qual é a velocidade média?",
-    "resposta": "60 km/h"
-  },
-  {
-    "id": "QV-L001-093",
-    "faixa": "14+",
-    "nivel": "10",
-    "tipo": "raciocinio",
-    "pista": "Raciocínio",
-    "pergunta": "Um produto custa 80 euros e tem desconto de 25%. Qual é o preço final?",
-    "resposta": "60 euros"
-  },
-  {
-    "id": "QV-L001-094",
-    "faixa": "14+",
-    "nivel": "2",
-    "tipo": "raciocinio",
-    "pista": "Lógica",
-    "pergunta": "Duas pessoas apertam a mão uma à outra uma vez. Quantos apertos de mão ocorrem?",
-    "resposta": "Um"
-  },
-  {
-    "id": "QV-L001-095",
-    "faixa": "14+",
-    "nivel": "4",
-    "tipo": "raciocinio",
-    "pista": "Mistérios de família",
-    "pergunta": "Numa família, duas mães e duas filhas foram ao cinema, mas compraram apenas três bilhetes, um por pessoa. Como é possível?",
-    "resposta": "Eram avó, mãe e filha."
-  },
-  {
-    "id": "QV-L001-096",
-    "faixa": "14+",
-    "nivel": "6",
-    "tipo": "raciocinio",
-    "pista": "Rasteiras",
-    "pergunta": "Uma pessoa olha para uma fotografia e diz: «Não tenho irmãos nem irmãs, mas o pai desta pessoa é filho do meu pai.» Quem está na fotografia?",
-    "resposta": "O seu filho ou a sua filha."
-  },
-  {
-    "id": "QV-L001-097",
-    "faixa": "14+",
-    "nivel": "9",
-    "tipo": "raciocinio",
-    "pista": "Pequenos enigmas",
-    "pergunta": "Tens três interruptores fora de uma sala e uma lâmpada incandescente dentro. Só podes entrar uma vez na sala. Como descobres qual interruptor a controla?",
-    "resposta": "Liga o primeiro por alguns minutos, desliga-o, liga o segundo e entra: acesa = segundo; apagada e quente = primeiro; apagada e fria = terceiro."
-  },
-  {
-    "id": "QV-L001-098",
-    "faixa": "14+",
-    "nivel": "5",
-    "tipo": "raciocinio",
-    "pista": "Lógica à mesa",
-    "pergunta": "Três pessoas têm chapéus: dois azuis e um vermelho. Cada uma vê os chapéus das outras. A primeira vê um azul e um vermelho. De que cor é o chapéu da primeira?",
-    "resposta": "Azul."
-  },
-  {
-    "id": "QV-L001-099",
-    "faixa": "14+",
-    "nivel": "7",
-    "tipo": "raciocinio",
-    "pista": "Desafios numéricos",
-    "pergunta": "Três números inteiros positivos diferentes somam 12 e o produto é 24. Quais são?",
-    "resposta": "1, 3 e 8."
-  },
-  {
-    "id": "QV-L001-100",
-    "faixa": "14+",
-    "nivel": "10",
-    "tipo": "raciocinio",
-    "pista": "Raciocínio surpreendente",
-    "pergunta": "Há 12 moedas aparentemente iguais; uma tem peso diferente, mas não sabes se é mais leve ou mais pesada. Com uma balança de dois pratos, qual é o número mínimo de pesagens que pode garantir a identificação da moeda e da diferença de peso?",
-    "resposta": "Três pesagens."
-  },
-  {
-    "id": "QV-L002-001",
-    "faixa": "6-9",
-    "nivel": 1,
-    "tipo": "conhecimento",
-    "pista": "Animais da quinta",
-    "pergunta": "Que animal faz «méé» e costuma ter lã?",
-    "resposta": "Ovelha"
-  },
-  {
-    "id": "QV-L002-002",
-    "faixa": "6-9",
-    "nivel": 2,
-    "tipo": "conhecimento",
-    "pista": "Cores à nossa volta",
-    "pergunta": "Que cor resulta de misturar tinta azul com tinta amarela?",
-    "resposta": "Verde"
-  },
-  {
-    "id": "QV-L002-003",
-    "faixa": "6-9",
-    "nivel": 3,
-    "tipo": "conhecimento",
-    "pista": "No jardim",
+    "pista": "Animais e natureza",
     "pergunta": "Que parte da planta absorve água do solo?",
     "resposta": "Raiz"
   },
   {
-    "id": "QV-L002-004",
+    "id": "QV100-007",
     "faixa": "6-9",
-    "nivel": 4,
+    "nivel": 7,
     "tipo": "conhecimento",
-    "pista": "O nosso corpo",
-    "pergunta": "Com que parte do corpo sentimos os cheiros?",
-    "resposta": "Nariz"
+    "pista": "Animais e natureza",
+    "pergunta": "Que animal marinho tem oito braços?",
+    "resposta": "Polvo"
   },
   {
-    "id": "QV-L002-005",
+    "id": "QV100-008",
     "faixa": "6-9",
-    "nivel": 5,
+    "nivel": 8,
+    "tipo": "raciocinio",
+    "pista": "Animais e natureza",
+    "pergunta": "Se vires três gatos e chegar mais um, quantos são?",
+    "resposta": "Quatro"
+  },
+  {
+    "id": "QV100-009",
+    "faixa": "6-9",
+    "nivel": 9,
+    "tipo": "raciocinio",
+    "pista": "Animais e natureza",
+    "pergunta": "Num ramo estão cinco pássaros e dois voam. Quantos ficam?",
+    "resposta": "Três"
+  },
+  {
+    "id": "QV100-010",
+    "faixa": "6-9",
+    "nivel": 10,
+    "tipo": "raciocinio",
+    "pista": "Animais e natureza",
+    "pergunta": "Tens dois pares de sapatos. Quantos sapatos tens?",
+    "resposta": "Quatro"
+  },
+  {
+    "id": "QV100-011",
+    "faixa": "6-9",
+    "nivel": 1,
     "tipo": "conhecimento",
-    "pista": "Objetos da escola",
-    "pergunta": "Que objeto usamos para apagar o que escrevemos a lápis?",
+    "pista": "Coisas do dia a dia",
+    "pergunta": "Quantos dias tem uma semana?",
+    "resposta": "Sete"
+  },
+  {
+    "id": "QV100-012",
+    "faixa": "6-9",
+    "nivel": 2,
+    "tipo": "conhecimento",
+    "pista": "Coisas do dia a dia",
+    "pergunta": "Que objeto usamos para apagar lápis?",
     "resposta": "Borracha"
   },
   {
-    "id": "QV-L002-006",
+    "id": "QV100-013",
     "faixa": "6-9",
-    "nivel": 6,
+    "nivel": 3,
     "tipo": "conhecimento",
-    "pista": "No céu",
+    "pista": "Coisas do dia a dia",
+    "pergunta": "Que veículo anda sobre carris?",
+    "resposta": "Comboio"
+  },
+  {
+    "id": "QV100-014",
+    "faixa": "6-9",
+    "nivel": 4,
+    "tipo": "conhecimento",
+    "pista": "Coisas do dia a dia",
+    "pergunta": "Que parte do corpo usamos para ouvir?",
+    "resposta": "Ouvidos"
+  },
+  {
+    "id": "QV100-015",
+    "faixa": "6-9",
+    "nivel": 5,
+    "tipo": "conhecimento",
+    "pista": "Coisas do dia a dia",
     "pergunta": "Como se chama o satélite natural da Terra?",
     "resposta": "Lua"
   },
   {
-    "id": "QV-L002-007",
+    "id": "QV100-016",
+    "faixa": "6-9",
+    "nivel": 6,
+    "tipo": "conhecimento",
+    "pista": "Coisas do dia a dia",
+    "pergunta": "Que cor resulta de misturar tinta azul e amarela?",
+    "resposta": "Verde"
+  },
+  {
+    "id": "QV100-017",
     "faixa": "6-9",
     "nivel": 7,
     "tipo": "conhecimento",
-    "pista": "Transportes",
-    "pergunta": "Que veículo tem duas rodas e pedais?",
-    "resposta": "Bicicleta"
+    "pista": "Coisas do dia a dia",
+    "pergunta": "Quantos meses tem um ano?",
+    "resposta": "Doze"
   },
   {
-    "id": "QV-L002-008",
+    "id": "QV100-018",
     "faixa": "6-9",
     "nivel": 8,
     "tipo": "raciocinio",
-    "pista": "Pequenos desafios",
-    "pergunta": "Tens quatro balões e rebentam dois. Quantos ficam por rebentar?",
-    "resposta": "Dois"
-  },
-  {
-    "id": "QV-L002-009",
-    "faixa": "6-9",
-    "nivel": 9,
-    "tipo": "raciocinio",
-    "pista": "Adivinhas divertidas",
-    "pergunta": "O que fica molhado enquanto seca outras coisas?",
-    "resposta": "Uma toalha"
-  },
-  {
-    "id": "QV-L002-010",
-    "faixa": "6-9",
-    "nivel": 10,
-    "tipo": "raciocinio",
-    "pista": "Rasteiras",
-    "pergunta": "Num cesto há seis ovos. Retiras quatro. Com quantos ovos ficas?",
+    "pista": "Coisas do dia a dia",
+    "pergunta": "Tens seis rebuçados e dás dois. Quantos restam?",
     "resposta": "Quatro"
   },
   {
-    "id": "QV-L002-011",
+    "id": "QV100-019",
+    "faixa": "6-9",
+    "nivel": 9,
+    "tipo": "raciocinio",
+    "pista": "Coisas do dia a dia",
+    "pergunta": "Se hoje é segunda-feira, que dia é amanhã?",
+    "resposta": "Terça-feira"
+  },
+  {
+    "id": "QV100-020",
+    "faixa": "6-9",
+    "nivel": 10,
+    "tipo": "raciocinio",
+    "pista": "Coisas do dia a dia",
+    "pergunta": "Num cesto há cinco maçãs e tiras três. Com quantas ficas?",
+    "resposta": "Três"
+  },
+  {
+    "id": "QV100-021",
     "faixa": "10-13",
     "nivel": 1,
     "tipo": "conhecimento",
-    "pista": "Animais extraordinários",
-    "pergunta": "Que ave não voadora é originária da Nova Zelândia e dá nome aos habitantes do país?",
-    "resposta": "Quivi"
+    "pista": "Ciência e planeta",
+    "pergunta": "Que órgão bombeia o sangue?",
+    "resposta": "Coração"
   },
   {
-    "id": "QV-L002-012",
+    "id": "QV100-022",
     "faixa": "10-13",
     "nivel": 2,
     "tipo": "conhecimento",
-    "pista": "O espaço",
+    "pista": "Ciência e planeta",
     "pergunta": "Qual é o maior planeta do Sistema Solar?",
     "resposta": "Júpiter"
   },
   {
-    "id": "QV-L002-013",
+    "id": "QV100-023",
     "faixa": "10-13",
     "nivel": 3,
     "tipo": "conhecimento",
-    "pista": "Ciência divertida",
-    "pergunta": "Que gás libertamos sobretudo na expiração e que as plantas usam na fotossíntese?",
-    "resposta": "Dióxido de carbono"
-  },
-  {
-    "id": "QV-L002-014",
-    "faixa": "10-13",
-    "nivel": 4,
-    "tipo": "conhecimento",
-    "pista": "Geografia",
-    "pergunta": "Que linha imaginária divide a Terra em hemisfério norte e sul?",
-    "resposta": "Equador"
-  },
-  {
-    "id": "QV-L002-015",
-    "faixa": "10-13",
-    "nivel": 5,
-    "tipo": "conhecimento",
-    "pista": "Tecnologia",
-    "pergunta": "Que dispositivo transforma sons em sinais elétricos para gravação?",
-    "resposta": "Microfone"
-  },
-  {
-    "id": "QV-L002-016",
-    "faixa": "10-13",
-    "nivel": 6,
-    "tipo": "conhecimento",
-    "pista": "História",
-    "pergunta": "Que povo da Antiguidade usava hieróglifos nas paredes dos templos?",
-    "resposta": "Egípcios antigos"
-  },
-  {
-    "id": "QV-L002-017",
-    "faixa": "10-13",
-    "nivel": 7,
-    "tipo": "conhecimento",
-    "pista": "Natureza",
-    "pergunta": "Como se chama a transformação de uma lagarta em borboleta?",
-    "resposta": "Metamorfose"
-  },
-  {
-    "id": "QV-L002-018",
-    "faixa": "10-13",
-    "nivel": 8,
-    "tipo": "raciocinio",
-    "pista": "Rasteiras",
-    "pergunta": "Se cinco máquinas fazem cinco brinquedos em cinco minutos, quanto tempo demoram cem máquinas a fazer cem brinquedos, ao mesmo ritmo?",
-    "resposta": "Cinco minutos"
-  },
-  {
-    "id": "QV-L002-019",
-    "faixa": "10-13",
-    "nivel": 9,
-    "tipo": "raciocinio",
-    "pista": "Lógica",
-    "pergunta": "Numa gaveta há meias vermelhas e azuis. Sem ver, quantas tens de tirar para garantir um par da mesma cor?",
-    "resposta": "Três"
-  },
-  {
-    "id": "QV-L002-020",
-    "faixa": "10-13",
-    "nivel": 10,
-    "tipo": "raciocinio",
-    "pista": "Desafios numéricos",
-    "pergunta": "Tenho o dobro da idade que tinha há cinco anos. Quantos anos tenho agora?",
-    "resposta": "Dez anos"
-  },
-  {
-    "id": "QV-L002-021",
-    "faixa": "14+",
-    "nivel": 1,
-    "tipo": "conhecimento",
-    "pista": "Curiosidades do mundo",
-    "pergunta": "Qual é o metal líquido à temperatura ambiente que tem símbolo Hg?",
+    "pista": "Ciência e planeta",
+    "pergunta": "Qual é o planeta mais próximo do Sol?",
     "resposta": "Mercúrio"
   },
   {
-    "id": "QV-L002-022",
+    "id": "QV100-024",
+    "faixa": "10-13",
+    "nivel": 4,
+    "tipo": "conhecimento",
+    "pista": "Ciência e planeta",
+    "pergunta": "Que linha imaginária divide a Terra em hemisférios norte e sul?",
+    "resposta": "Equador"
+  },
+  {
+    "id": "QV100-025",
+    "faixa": "10-13",
+    "nivel": 5,
+    "tipo": "conhecimento",
+    "pista": "Ciência e planeta",
+    "pergunta": "Qual é o maior oceano da Terra?",
+    "resposta": "Pacífico"
+  },
+  {
+    "id": "QV100-026",
+    "faixa": "10-13",
+    "nivel": 6,
+    "tipo": "conhecimento",
+    "pista": "Ciência e planeta",
+    "pergunta": "Que gás é usado pelas plantas na fotossíntese?",
+    "resposta": "Dióxido de carbono"
+  },
+  {
+    "id": "QV100-027",
+    "faixa": "10-13",
+    "nivel": 7,
+    "tipo": "conhecimento",
+    "pista": "Ciência e planeta",
+    "pergunta": "Que mamífero põe ovos e tem bico semelhante ao de um pato?",
+    "resposta": "Ornitorrinco"
+  },
+  {
+    "id": "QV100-028",
+    "faixa": "10-13",
+    "nivel": 8,
+    "tipo": "raciocinio",
+    "pista": "Ciência e planeta",
+    "pergunta": "Se a Terra completar duas voltas ao Sol, quantos anos passaram?",
+    "resposta": "Dois"
+  },
+  {
+    "id": "QV100-029",
+    "faixa": "10-13",
+    "nivel": 9,
+    "tipo": "raciocinio",
+    "pista": "Ciência e planeta",
+    "pergunta": "Uma experiência dura 15 minutos e repete-se três vezes. Quanto tempo dura?",
+    "resposta": "45 minutos"
+  },
+  {
+    "id": "QV100-030",
+    "faixa": "10-13",
+    "nivel": 10,
+    "tipo": "raciocinio",
+    "pista": "Ciência e planeta",
+    "pergunta": "Há três frascos com quatro sementes cada. Quantas sementes existem?",
+    "resposta": "Doze"
+  },
+  {
+    "id": "QV100-031",
+    "faixa": "10-13",
+    "nivel": 1,
+    "tipo": "conhecimento",
+    "pista": "Histórias e desafios",
+    "pergunta": "Em que país ficam as pirâmides de Gizé?",
+    "resposta": "Egito"
+  },
+  {
+    "id": "QV100-032",
+    "faixa": "10-13",
+    "nivel": 2,
+    "tipo": "conhecimento",
+    "pista": "Histórias e desafios",
+    "pergunta": "Quantas cordas tem uma guitarra clássica?",
+    "resposta": "Seis"
+  },
+  {
+    "id": "QV100-033",
+    "faixa": "10-13",
+    "nivel": 3,
+    "tipo": "conhecimento",
+    "pista": "Histórias e desafios",
+    "pergunta": "Que povo antigo usava hieróglifos nos templos?",
+    "resposta": "Egípcios"
+  },
+  {
+    "id": "QV100-034",
+    "faixa": "10-13",
+    "nivel": 4,
+    "tipo": "conhecimento",
+    "pista": "Histórias e desafios",
+    "pergunta": "O que significa WWW?",
+    "resposta": "World Wide Web"
+  },
+  {
+    "id": "QV100-035",
+    "faixa": "10-13",
+    "nivel": 5,
+    "tipo": "conhecimento",
+    "pista": "Histórias e desafios",
+    "pergunta": "Que dispositivo transforma sons em sinais elétricos?",
+    "resposta": "Microfone"
+  },
+  {
+    "id": "QV100-036",
+    "faixa": "10-13",
+    "nivel": 6,
+    "tipo": "conhecimento",
+    "pista": "Histórias e desafios",
+    "pergunta": "Como se chama o processo de uma lagarta se tornar borboleta?",
+    "resposta": "Metamorfose"
+  },
+  {
+    "id": "QV100-037",
+    "faixa": "10-13",
+    "nivel": 7,
+    "tipo": "conhecimento",
+    "pista": "Histórias e desafios",
+    "pergunta": "Que ave não voadora dá nome informal aos habitantes da Nova Zelândia?",
+    "resposta": "Quivi"
+  },
+  {
+    "id": "QV100-038",
+    "faixa": "10-13",
+    "nivel": 8,
+    "tipo": "raciocinio",
+    "pista": "Histórias e desafios",
+    "pergunta": "Ultrapassas o segundo classificado. Em que lugar ficas?",
+    "resposta": "Segundo"
+  },
+  {
+    "id": "QV100-039",
+    "faixa": "10-13",
+    "nivel": 9,
+    "tipo": "raciocinio",
+    "pista": "Histórias e desafios",
+    "pergunta": "Se tens três maçãs e tiras duas, com quantas ficas?",
+    "resposta": "Duas"
+  },
+  {
+    "id": "QV100-040",
+    "faixa": "10-13",
+    "nivel": 10,
+    "tipo": "raciocinio",
+    "pista": "Histórias e desafios",
+    "pergunta": "Cinco máquinas fazem cinco brinquedos em cinco minutos. Cem máquinas fazem cem brinquedos em quanto tempo?",
+    "resposta": "Cinco minutos"
+  },
+  {
+    "id": "QV100-041",
     "faixa": "14+",
     "nivel": 1,
     "tipo": "conhecimento",
-    "pista": "Comida pelo mundo",
+    "pista": "Ciência e natureza",
+    "pergunta": "Que elemento químico tem símbolo Au?",
+    "resposta": "Ouro"
+  },
+  {
+    "id": "QV100-042",
+    "faixa": "14+",
+    "nivel": 2,
+    "tipo": "conhecimento",
+    "pista": "Ciência e natureza",
+    "pergunta": "Que processo permite às plantas usar luz para produzir matéria orgânica?",
+    "resposta": "Fotossíntese"
+  },
+  {
+    "id": "QV100-043",
+    "faixa": "14+",
+    "nivel": 3,
+    "tipo": "conhecimento",
+    "pista": "Ciência e natureza",
+    "pergunta": "Qual é o símbolo químico do sódio?",
+    "resposta": "Na"
+  },
+  {
+    "id": "QV100-044",
+    "faixa": "14+",
+    "nivel": 4,
+    "tipo": "conhecimento",
+    "pista": "Ciência e natureza",
+    "pergunta": "Que molécula transporta a informação genética?",
+    "resposta": "ADN"
+  },
+  {
+    "id": "QV100-045",
+    "faixa": "14+",
+    "nivel": 5,
+    "tipo": "conhecimento",
+    "pista": "Ciência e natureza",
+    "pergunta": "Que gás constitui a maior parte da atmosfera terrestre?",
+    "resposta": "Azoto"
+  },
+  {
+    "id": "QV100-046",
+    "faixa": "14+",
+    "nivel": 6,
+    "tipo": "conhecimento",
+    "pista": "Ciência e natureza",
+    "pergunta": "Qual é a unidade SI de frequência?",
+    "resposta": "Hertz"
+  },
+  {
+    "id": "QV100-047",
+    "faixa": "14+",
+    "nivel": 7,
+    "tipo": "conhecimento",
+    "pista": "Ciência e natureza",
+    "pergunta": "Como se chama uma rocha formada pelo arrefecimento da lava à superfície?",
+    "resposta": "Rocha ígnea extrusiva"
+  },
+  {
+    "id": "QV100-048",
+    "faixa": "14+",
+    "nivel": 8,
+    "tipo": "raciocinio",
+    "pista": "Ciência e natureza",
+    "pergunta": "Se um quadrado tem lado de 9 cm, qual é o perímetro?",
+    "resposta": "36 cm"
+  },
+  {
+    "id": "QV100-049",
+    "faixa": "14+",
+    "nivel": 9,
+    "tipo": "raciocinio",
+    "pista": "Ciência e natureza",
+    "pergunta": "Se a temperatura sobe de 12 para 19 graus, quantos graus aumentou?",
+    "resposta": "Sete"
+  },
+  {
+    "id": "QV100-050",
+    "faixa": "14+",
+    "nivel": 10,
+    "tipo": "raciocinio",
+    "pista": "Ciência e natureza",
+    "pergunta": "Um objeto percorre 120 km em duas horas. Qual é a velocidade média?",
+    "resposta": "60 km/h"
+  },
+  {
+    "id": "QV100-051",
+    "faixa": "14+",
+    "nivel": 1,
+    "tipo": "conhecimento",
+    "pista": "Cinema e música",
+    "pergunta": "Que filme da Pixar apresenta o cowboy Woody?",
+    "resposta": "Toy Story"
+  },
+  {
+    "id": "QV100-052",
+    "faixa": "14+",
+    "nivel": 2,
+    "tipo": "conhecimento",
+    "pista": "Cinema e música",
+    "pergunta": "Que banda lançou Abbey Road?",
+    "resposta": "The Beatles"
+  },
+  {
+    "id": "QV100-053",
+    "faixa": "14+",
+    "nivel": 3,
+    "tipo": "conhecimento",
+    "pista": "Cinema e música",
+    "pergunta": "Quem realizou Titanic de 1997?",
+    "resposta": "James Cameron"
+  },
+  {
+    "id": "QV100-054",
+    "faixa": "14+",
+    "nivel": 4,
+    "tipo": "conhecimento",
+    "pista": "Cinema e música",
+    "pergunta": "Quantas linhas tem uma pauta musical?",
+    "resposta": "Cinco"
+  },
+  {
+    "id": "QV100-055",
+    "faixa": "14+",
+    "nivel": 5,
+    "tipo": "conhecimento",
+    "pista": "Cinema e música",
+    "pergunta": "Quem compôs a Nona Sinfonia?",
+    "resposta": "Beethoven"
+  },
+  {
+    "id": "QV100-056",
+    "faixa": "14+",
+    "nivel": 6,
+    "tipo": "conhecimento",
+    "pista": "Cinema e música",
+    "pergunta": "Que banda lançou Bohemian Rhapsody?",
+    "resposta": "Queen"
+  },
+  {
+    "id": "QV100-057",
+    "faixa": "14+",
+    "nivel": 7,
+    "tipo": "conhecimento",
+    "pista": "Cinema e música",
+    "pergunta": "Quem compôs a banda sonora de Star Wars de 1977?",
+    "resposta": "John Williams"
+  },
+  {
+    "id": "QV100-058",
+    "faixa": "14+",
+    "nivel": 8,
+    "tipo": "raciocinio",
+    "pista": "Cinema e música",
+    "pergunta": "Um concerto começa às 20h e dura duas horas. A que horas termina?",
+    "resposta": "22h"
+  },
+  {
+    "id": "QV100-059",
+    "faixa": "14+",
+    "nivel": 9,
+    "tipo": "raciocinio",
+    "pista": "Cinema e música",
+    "pergunta": "Se um álbum tem 12 faixas e ouves metade, quantas ouviste?",
+    "resposta": "Seis"
+  },
+  {
+    "id": "QV100-060",
+    "faixa": "14+",
+    "nivel": 10,
+    "tipo": "raciocinio",
+    "pista": "Cinema e música",
+    "pergunta": "Um filme dura 90 minutos. Quantas horas e minutos são?",
+    "resposta": "Uma hora e trinta minutos"
+  },
+  {
+    "id": "QV100-061",
+    "faixa": "14+",
+    "nivel": 1,
+    "tipo": "conhecimento",
+    "pista": "História e lugares",
+    "pergunta": "Em que ano ocorreu o 25 de Abril em Portugal?",
+    "resposta": "1974"
+  },
+  {
+    "id": "QV100-062",
+    "faixa": "14+",
+    "nivel": 2,
+    "tipo": "conhecimento",
+    "pista": "História e lugares",
+    "pergunta": "Que civilização construiu Machu Picchu?",
+    "resposta": "Inca"
+  },
+  {
+    "id": "QV100-063",
+    "faixa": "14+",
+    "nivel": 3,
+    "tipo": "conhecimento",
+    "pista": "História e lugares",
+    "pergunta": "Em que ano caiu o Muro de Berlim?",
+    "resposta": "1989"
+  },
+  {
+    "id": "QV100-064",
+    "faixa": "14+",
+    "nivel": 4,
+    "tipo": "conhecimento",
+    "pista": "História e lugares",
+    "pergunta": "Qual é a capital do Canadá?",
+    "resposta": "Otava"
+  },
+  {
+    "id": "QV100-065",
+    "faixa": "14+",
+    "nivel": 5,
+    "tipo": "conhecimento",
+    "pista": "História e lugares",
+    "pergunta": "Que tratado foi assinado em 1494 entre Portugal e Castela?",
+    "resposta": "Tratado de Tordesilhas"
+  },
+  {
+    "id": "QV100-066",
+    "faixa": "14+",
+    "nivel": 6,
+    "tipo": "conhecimento",
+    "pista": "História e lugares",
+    "pergunta": "Que navegador chegou à Índia por mar em 1498?",
+    "resposta": "Vasco da Gama"
+  },
+  {
+    "id": "QV100-067",
+    "faixa": "14+",
+    "nivel": 7,
+    "tipo": "conhecimento",
+    "pista": "História e lugares",
+    "pergunta": "Que estreito separa a Europa de África junto a Espanha e Marrocos?",
+    "resposta": "Gibraltar"
+  },
+  {
+    "id": "QV100-068",
+    "faixa": "14+",
+    "nivel": 8,
+    "tipo": "raciocinio",
+    "pista": "História e lugares",
+    "pergunta": "Se uma viagem começa em 1490 e termina em 1493, quantos anos decorrem?",
+    "resposta": "Três"
+  },
+  {
+    "id": "QV100-069",
+    "faixa": "14+",
+    "nivel": 9,
+    "tipo": "raciocinio",
+    "pista": "História e lugares",
+    "pergunta": "Um museu tem quatro salas com seis mapas cada. Quantos mapas tem?",
+    "resposta": "24"
+  },
+  {
+    "id": "QV100-070",
+    "faixa": "14+",
+    "nivel": 10,
+    "tipo": "raciocinio",
+    "pista": "História e lugares",
+    "pergunta": "Uma cidade foi fundada em 1800. Quantos anos completou em 1900?",
+    "resposta": "Cem"
+  },
+  {
+    "id": "QV100-071",
+    "faixa": "14+",
+    "nivel": 1,
+    "tipo": "conhecimento",
+    "pista": "Artes e livros",
+    "pergunta": "Quem escreveu Os Lusíadas?",
+    "resposta": "Luís de Camões"
+  },
+  {
+    "id": "QV100-072",
+    "faixa": "14+",
+    "nivel": 2,
+    "tipo": "conhecimento",
+    "pista": "Artes e livros",
+    "pergunta": "Quem pintou A Noite Estrelada?",
+    "resposta": "Vincent van Gogh"
+  },
+  {
+    "id": "QV100-073",
+    "faixa": "14+",
+    "nivel": 3,
+    "tipo": "conhecimento",
+    "pista": "Artes e livros",
+    "pergunta": "Quem escreveu Dom Quixote?",
+    "resposta": "Miguel de Cervantes"
+  },
+  {
+    "id": "QV100-074",
+    "faixa": "14+",
+    "nivel": 4,
+    "tipo": "conhecimento",
+    "pista": "Artes e livros",
+    "pergunta": "Quem pintou Guernica?",
+    "resposta": "Pablo Picasso"
+  },
+  {
+    "id": "QV100-075",
+    "faixa": "14+",
+    "nivel": 5,
+    "tipo": "conhecimento",
+    "pista": "Artes e livros",
+    "pergunta": "Quem escreveu Cem Anos de Solidão?",
+    "resposta": "Gabriel García Márquez"
+  },
+  {
+    "id": "QV100-076",
+    "faixa": "14+",
+    "nivel": 6,
+    "tipo": "conhecimento",
+    "pista": "Artes e livros",
+    "pergunta": "Que técnica forma imagens com pequenas peças de pedra ou vidro?",
+    "resposta": "Mosaico"
+  },
+  {
+    "id": "QV100-077",
+    "faixa": "14+",
+    "nivel": 7,
+    "tipo": "conhecimento",
+    "pista": "Artes e livros",
+    "pergunta": "Quem criou Sherlock Holmes?",
+    "resposta": "Arthur Conan Doyle"
+  },
+  {
+    "id": "QV100-078",
+    "faixa": "14+",
+    "nivel": 8,
+    "tipo": "raciocinio",
+    "pista": "Artes e livros",
+    "pergunta": "Se uma estante tem três prateleiras com sete livros cada, quantos livros são?",
+    "resposta": "21"
+  },
+  {
+    "id": "QV100-079",
+    "faixa": "14+",
+    "nivel": 9,
+    "tipo": "raciocinio",
+    "pista": "Artes e livros",
+    "pergunta": "Leste 30 páginas de um livro de 90. Que fração leste?",
+    "resposta": "Um terço"
+  },
+  {
+    "id": "QV100-080",
+    "faixa": "14+",
+    "nivel": 10,
+    "tipo": "raciocinio",
+    "pista": "Artes e livros",
+    "pergunta": "Duas pessoas compram quatro bilhetes cada. Quantos bilhetes compram?",
+    "resposta": "Oito"
+  },
+  {
+    "id": "QV100-081",
+    "faixa": "14+",
+    "nivel": 1,
+    "tipo": "conhecimento",
+    "pista": "Sabores e tradições",
+    "pergunta": "Qual é o ingrediente principal do guacamole?",
+    "resposta": "Abacate"
+  },
+  {
+    "id": "QV100-082",
+    "faixa": "14+",
+    "nivel": 2,
+    "tipo": "conhecimento",
+    "pista": "Sabores e tradições",
+    "pergunta": "De que cereal se faz tradicionalmente risoto?",
+    "resposta": "Arroz"
+  },
+  {
+    "id": "QV100-083",
+    "faixa": "14+",
+    "nivel": 3,
+    "tipo": "conhecimento",
+    "pista": "Sabores e tradições",
+    "pergunta": "Que fruto seco é a base do maçapão tradicional?",
+    "resposta": "Amêndoa"
+  },
+  {
+    "id": "QV100-084",
+    "faixa": "14+",
+    "nivel": 4,
+    "tipo": "conhecimento",
+    "pista": "Sabores e tradições",
+    "pergunta": "Que leguminosa é a base do húmus?",
+    "resposta": "Grão-de-bico"
+  },
+  {
+    "id": "QV100-085",
+    "faixa": "14+",
+    "nivel": 5,
+    "tipo": "conhecimento",
+    "pista": "Sabores e tradições",
     "pergunta": "De que país é originário o sushi?",
     "resposta": "Japão"
   },
   {
-    "id": "QV-L002-023",
-    "faixa": "14+",
-    "nivel": 1,
-    "tipo": "conhecimento",
-    "pista": "Cinema",
-    "pergunta": "Que ator interpretou Jack Sparrow nos filmes Piratas das Caraíbas?",
-    "resposta": "Johnny Depp"
-  },
-  {
-    "id": "QV-L002-024",
-    "faixa": "14+",
-    "nivel": 1,
-    "tipo": "conhecimento",
-    "pista": "Música",
-    "pergunta": "Que instrumento de teclas tem cordas percutidas por martelos?",
-    "resposta": "Piano"
-  },
-  {
-    "id": "QV-L002-025",
-    "faixa": "14+",
-    "nivel": 1,
-    "tipo": "conhecimento",
-    "pista": "História de Portugal",
-    "pergunta": "Que cidade portuguesa é conhecida como «cidade dos estudantes» pela sua universidade histórica?",
-    "resposta": "Coimbra"
-  },
-  {
-    "id": "QV-L002-026",
-    "faixa": "14+",
-    "nivel": 1,
-    "tipo": "conhecimento",
-    "pista": "Desporto",
-    "pergunta": "Quantos anéis aparecem no símbolo olímpico?",
-    "resposta": "Cinco"
-  },
-  {
-    "id": "QV-L002-027",
-    "faixa": "14+",
-    "nivel": 1,
-    "tipo": "raciocinio",
-    "pista": "Rasteiras em família",
-    "pergunta": "Quatro irmãos chamam-se Norte, Sul, Este e Oeste. Como se chama o quarto irmão?",
-    "resposta": "Oeste"
-  },
-  {
-    "id": "QV-L002-028",
-    "faixa": "14+",
-    "nivel": 1,
-    "tipo": "raciocinio",
-    "pista": "Lógica do quotidiano",
-    "pergunta": "Se todos os cães do grupo usam coleira e o Max é um cão desse grupo, o Max usa coleira?",
-    "resposta": "Sim"
-  },
-  {
-    "id": "QV-L002-029",
-    "faixa": "14+",
-    "nivel": 2,
-    "tipo": "conhecimento",
-    "pista": "Natureza",
-    "pergunta": "Que animal terrestre é conhecido pela sua tromba e grandes orelhas?",
-    "resposta": "Elefante"
-  },
-  {
-    "id": "QV-L002-030",
-    "faixa": "14+",
-    "nivel": 2,
-    "tipo": "conhecimento",
-    "pista": "Literatura",
-    "pergunta": "Quem escreveu o romance «1984»?",
-    "resposta": "George Orwell"
-  },
-  {
-    "id": "QV-L002-031",
-    "faixa": "14+",
-    "nivel": 2,
-    "tipo": "conhecimento",
-    "pista": "Ciência",
-    "pergunta": "Que unidade é usada para medir a intensidade da corrente elétrica no SI?",
-    "resposta": "Ampere"
-  },
-  {
-    "id": "QV-L002-032",
-    "faixa": "14+",
-    "nivel": 2,
-    "tipo": "conhecimento",
-    "pista": "Geografia",
-    "pergunta": "Qual é a capital da Islândia?",
-    "resposta": "Reiquiavique"
-  },
-  {
-    "id": "QV-L002-033",
-    "faixa": "14+",
-    "nivel": 2,
-    "tipo": "conhecimento",
-    "pista": "Arte",
-    "pergunta": "Que artista pintou o teto da Capela Sistina?",
-    "resposta": "Miguel Ângelo"
-  },
-  {
-    "id": "QV-L002-034",
-    "faixa": "14+",
-    "nivel": 2,
-    "tipo": "conhecimento",
-    "pista": "Gastronomia",
-    "pergunta": "Que ingrediente dá a cor amarela típica à paelha valenciana?",
-    "resposta": "Açafrão"
-  },
-  {
-    "id": "QV-L002-035",
-    "faixa": "14+",
-    "nivel": 2,
-    "tipo": "raciocinio",
-    "pista": "Jogos de palavras",
-    "pergunta": "Qual destas palavras é um palíndromo, isto é, lê-se igual nos dois sentidos: «osso» ou «casa»?",
-    "resposta": "Osso"
-  },
-  {
-    "id": "QV-L002-036",
-    "faixa": "14+",
-    "nivel": 2,
-    "tipo": "raciocinio",
-    "pista": "Desafios numéricos",
-    "pergunta": "Qual é o próximo número se a regra for somar 3: 2, 5, 8, 11, ...?",
-    "resposta": "14"
-  },
-  {
-    "id": "QV-L002-037",
-    "faixa": "14+",
-    "nivel": 3,
-    "tipo": "conhecimento",
-    "pista": "Mistérios do mar",
-    "pergunta": "Que mamífero marinho usa ecolocalização e é conhecido pela inteligência?",
-    "resposta": "Golfinho"
-  },
-  {
-    "id": "QV-L002-038",
-    "faixa": "14+",
-    "nivel": 3,
-    "tipo": "conhecimento",
-    "pista": "Tecnologia",
-    "pergunta": "O que significa a sigla GPS?",
-    "resposta": "Global Positioning System"
-  },
-  {
-    "id": "QV-L002-039",
-    "faixa": "14+",
-    "nivel": 3,
-    "tipo": "conhecimento",
-    "pista": "História",
-    "pergunta": "Em que país teve origem a civilização asteca?",
-    "resposta": "México"
-  },
-  {
-    "id": "QV-L002-040",
-    "faixa": "14+",
-    "nivel": 3,
-    "tipo": "conhecimento",
-    "pista": "Ciência do quotidiano",
-    "pergunta": "Que escala é tradicionalmente usada para medir a acidez de uma solução?",
-    "resposta": "Escala de pH"
-  },
-  {
-    "id": "QV-L002-041",
-    "faixa": "14+",
-    "nivel": 3,
-    "tipo": "conhecimento",
-    "pista": "Curiosidades",
-    "pergunta": "Que fruto seco é o ingrediente principal do maçapão tradicional?",
-    "resposta": "Amêndoa"
-  },
-  {
-    "id": "QV-L002-042",
-    "faixa": "14+",
-    "nivel": 3,
-    "tipo": "conhecimento",
-    "pista": "Música",
-    "pergunta": "Que compositor alemão escreveu a Nona Sinfonia?",
-    "resposta": "Ludwig van Beethoven"
-  },
-  {
-    "id": "QV-L002-043",
-    "faixa": "14+",
-    "nivel": 3,
-    "tipo": "raciocinio",
-    "pista": "Mistérios da mesa",
-    "pergunta": "Numa mesa há quatro velas acesas. Apagas duas e deixas as outras arder até ao fim. Quantas velas sobram?",
-    "resposta": "Duas"
-  },
-  {
-    "id": "QV-L002-044",
-    "faixa": "14+",
-    "nivel": 3,
-    "tipo": "raciocinio",
-    "pista": "Rasteiras",
-    "pergunta": "Um avião sofre um acidente na fronteira entre dois países. Em que país se enterram os sobreviventes?",
-    "resposta": "Não se enterram sobreviventes"
-  },
-  {
-    "id": "QV-L002-045",
-    "faixa": "14+",
-    "nivel": 4,
-    "tipo": "conhecimento",
-    "pista": "Cinema de animação",
-    "pergunta": "Que estúdio criou o filme «A Viagem de Chihiro»?",
-    "resposta": "Studio Ghibli"
-  },
-  {
-    "id": "QV-L002-046",
-    "faixa": "14+",
-    "nivel": 4,
-    "tipo": "conhecimento",
-    "pista": "Natureza",
-    "pergunta": "Como se chama a camada de gases que envolve a Terra?",
-    "resposta": "Atmosfera"
-  },
-  {
-    "id": "QV-L002-047",
-    "faixa": "14+",
-    "nivel": 4,
-    "tipo": "conhecimento",
-    "pista": "Línguas",
-    "pergunta": "Que língua é predominantemente falada no Brasil?",
-    "resposta": "Português"
-  },
-  {
-    "id": "QV-L002-048",
-    "faixa": "14+",
-    "nivel": 4,
-    "tipo": "conhecimento",
-    "pista": "História",
-    "pergunta": "Que império construiu o Coliseu de Roma?",
-    "resposta": "Império Romano"
-  },
-  {
-    "id": "QV-L002-049",
-    "faixa": "14+",
-    "nivel": 4,
-    "tipo": "conhecimento",
-    "pista": "Arte urbana",
-    "pergunta": "Que técnica usa pequenos azulejos para compor uma imagem?",
-    "resposta": "Mosaico"
-  },
-  {
-    "id": "QV-L002-050",
-    "faixa": "14+",
-    "nivel": 4,
-    "tipo": "conhecimento",
-    "pista": "Desporto",
-    "pergunta": "Em que desporto se usa uma bola oval e se marca um ensaio?",
-    "resposta": "Râguebi"
-  },
-  {
-    "id": "QV-L002-051",
-    "faixa": "14+",
-    "nivel": 4,
-    "tipo": "raciocinio",
-    "pista": "Lógica",
-    "pergunta": "Há três caixas rotuladas maçãs, laranjas e mistura, mas todos os rótulos estão errados. De que caixa retiras uma fruta para descobrir o conteúdo de todas?",
-    "resposta": "Da caixa rotulada «mistura»"
-  },
-  {
-    "id": "QV-L002-052",
-    "faixa": "14+",
-    "nivel": 4,
-    "tipo": "raciocinio",
-    "pista": "Padrões",
-    "pergunta": "Qual é o próximo número na sequência de quadrados perfeitos 1, 4, 9, 16, ...?",
-    "resposta": "25"
-  },
-  {
-    "id": "QV-L002-053",
-    "faixa": "14+",
-    "nivel": 5,
-    "tipo": "conhecimento",
-    "pista": "Espaço",
-    "pergunta": "Qual é a estrela mais próxima da Terra, excluindo o Sol?",
-    "resposta": "Próxima Centauri"
-  },
-  {
-    "id": "QV-L002-054",
-    "faixa": "14+",
-    "nivel": 5,
-    "tipo": "conhecimento",
-    "pista": "Matemática curiosa",
-    "pergunta": "Como se chama um número divisível apenas por 1 e por si próprio, quando maior que 1?",
-    "resposta": "Número primo"
-  },
-  {
-    "id": "QV-L002-055",
-    "faixa": "14+",
-    "nivel": 5,
-    "tipo": "conhecimento",
-    "pista": "Cozinha",
-    "pergunta": "Que leguminosa é a base tradicional do húmus?",
-    "resposta": "Grão-de-bico"
-  },
-  {
-    "id": "QV-L002-056",
-    "faixa": "14+",
-    "nivel": 5,
-    "tipo": "conhecimento",
-    "pista": "História de Portugal",
-    "pergunta": "Que monarca português ficou conhecido pelo cognome «O Lavrador»?",
-    "resposta": "D. Dinis"
-  },
-  {
-    "id": "QV-L002-057",
-    "faixa": "14+",
-    "nivel": 5,
-    "tipo": "conhecimento",
-    "pista": "Cinema",
-    "pergunta": "Que realizador dirigiu «E.T. - O Extraterrestre»?",
-    "resposta": "Steven Spielberg"
-  },
-  {
-    "id": "QV-L002-058",
-    "faixa": "14+",
-    "nivel": 5,
-    "tipo": "conhecimento",
-    "pista": "Natureza",
-    "pergunta": "Que gás é essencial à respiração aeróbia humana?",
-    "resposta": "Oxigénio"
-  },
-  {
-    "id": "QV-L002-059",
-    "faixa": "14+",
-    "nivel": 5,
-    "tipo": "raciocinio",
-    "pista": "Enigmas",
-    "pergunta": "Um avô, o seu filho e o seu neto partilham três bolos, um por pessoa. Quantas pessoas são?",
-    "resposta": "Três"
-  },
-  {
-    "id": "QV-L002-060",
-    "faixa": "14+",
-    "nivel": 5,
-    "tipo": "raciocinio",
-    "pista": "Rasteiras",
-    "pergunta": "Se um galo puser um ovo no telhado inclinado, para que lado cai?",
-    "resposta": "Galos não põem ovos"
-  },
-  {
-    "id": "QV-L002-061",
+    "id": "QV100-086",
     "faixa": "14+",
     "nivel": 6,
     "tipo": "conhecimento",
-    "pista": "Geografia",
-    "pergunta": "Qual é o maior país da América do Sul em área?",
-    "resposta": "Brasil"
-  },
-  {
-    "id": "QV-L002-062",
-    "faixa": "14+",
-    "nivel": 6,
-    "tipo": "conhecimento",
-    "pista": "Música",
-    "pergunta": "Quantas notas diferentes tem a escala diatónica maior antes de repetir a oitava?",
-    "resposta": "Sete"
-  },
-  {
-    "id": "QV-L002-063",
-    "faixa": "14+",
-    "nivel": 6,
-    "tipo": "conhecimento",
-    "pista": "Ciência",
-    "pergunta": "Qual é a fórmula química do dióxido de carbono?",
-    "resposta": "CO₂"
-  },
-  {
-    "id": "QV-L002-064",
-    "faixa": "14+",
-    "nivel": 6,
-    "tipo": "conhecimento",
-    "pista": "Arquitetura",
-    "pergunta": "Em que cidade se encontra o monumento Torre Eiffel?",
-    "resposta": "Paris"
-  },
-  {
-    "id": "QV-L002-065",
-    "faixa": "14+",
-    "nivel": 6,
-    "tipo": "conhecimento",
-    "pista": "Literatura",
-    "pergunta": "Quem escreveu «O Principezinho»?",
-    "resposta": "Antoine de Saint-Exupéry"
-  },
-  {
-    "id": "QV-L002-066",
-    "faixa": "14+",
-    "nivel": 6,
-    "tipo": "conhecimento",
-    "pista": "Mitologia",
-    "pergunta": "Na mitologia nórdica, que deus usa o martelo Mjölnir?",
-    "resposta": "Thor"
-  },
-  {
-    "id": "QV-L002-067",
-    "faixa": "14+",
-    "nivel": 6,
-    "tipo": "raciocinio",
-    "pista": "Desafios numéricos",
-    "pergunta": "Se um livro custa 12 euros e dois livros iguais custam o dobro, quanto custam três?",
-    "resposta": "36 euros"
-  },
-  {
-    "id": "QV-L002-068",
-    "faixa": "14+",
-    "nivel": 6,
-    "tipo": "raciocinio",
-    "pista": "Lógica à mesa",
-    "pergunta": "Quatro pessoas brindam, cada par toca os copos uma única vez. Quantos brindes entre pares há?",
-    "resposta": "Seis"
-  },
-  {
-    "id": "QV-L002-069",
-    "faixa": "14+",
-    "nivel": 7,
-    "tipo": "conhecimento",
-    "pista": "Curiosidades naturais",
-    "pergunta": "Que mamífero terrestre tem o pescoço mais comprido?",
-    "resposta": "Girafa"
-  },
-  {
-    "id": "QV-L002-070",
-    "faixa": "14+",
-    "nivel": 7,
-    "tipo": "conhecimento",
-    "pista": "Tecnologia",
-    "pergunta": "Que protocolo identifica páginas da Web com endereços que começam por https?",
-    "resposta": "HTTPS"
-  },
-  {
-    "id": "QV-L002-071",
-    "faixa": "14+",
-    "nivel": 7,
-    "tipo": "conhecimento",
-    "pista": "História",
-    "pergunta": "Que cidade foi soterrada pela erupção do Vesúvio em 79 d.C.?",
-    "resposta": "Pompeia"
-  },
-  {
-    "id": "QV-L002-072",
-    "faixa": "14+",
-    "nivel": 7,
-    "tipo": "conhecimento",
-    "pista": "Geografia",
-    "pergunta": "Que país europeu tem a forma de uma bota no mapa?",
-    "resposta": "Itália"
-  },
-  {
-    "id": "QV-L002-073",
-    "faixa": "14+",
-    "nivel": 7,
-    "tipo": "conhecimento",
-    "pista": "Ciência",
-    "pergunta": "Que partícula subatómica tem carga elétrica negativa?",
-    "resposta": "Eletrão"
-  },
-  {
-    "id": "QV-L002-074",
-    "faixa": "14+",
-    "nivel": 7,
-    "tipo": "raciocinio",
-    "pista": "Mistérios de números",
-    "pergunta": "Qual é o número que, multiplicado por 4 e depois diminuído de 6, dá 18?",
-    "resposta": "6"
-  },
-  {
-    "id": "QV-L002-075",
-    "faixa": "14+",
-    "nivel": 7,
-    "tipo": "raciocinio",
-    "pista": "Adivinhas",
-    "pergunta": "O que tem cidades, estradas e rios, mas não tem casas nem água de verdade?",
-    "resposta": "Um mapa"
-  },
-  {
-    "id": "QV-L002-076",
-    "faixa": "14+",
-    "nivel": 7,
-    "tipo": "raciocinio",
-    "pista": "Probabilidades",
-    "pergunta": "Num dado equilibrado, qual é a probabilidade de sair um número maior que 4?",
-    "resposta": "Um terço"
-  },
-  {
-    "id": "QV-L002-077",
-    "faixa": "14+",
-    "nivel": 8,
-    "tipo": "conhecimento",
-    "pista": "Desporto",
-    "pergunta": "Qual é o desporto praticado no torneio de Wimbledon?",
-    "resposta": "Ténis"
-  },
-  {
-    "id": "QV-L002-078",
-    "faixa": "14+",
-    "nivel": 8,
-    "tipo": "conhecimento",
-    "pista": "Artes",
-    "pergunta": "Qual é o nome da técnica japonesa de dobrar papel para criar figuras?",
-    "resposta": "Origami"
-  },
-  {
-    "id": "QV-L002-079",
-    "faixa": "14+",
-    "nivel": 8,
-    "tipo": "conhecimento",
-    "pista": "Música",
-    "pergunta": "Que banda lançou a canção «Bohemian Rhapsody»?",
-    "resposta": "Queen"
-  },
-  {
-    "id": "QV-L002-080",
-    "faixa": "14+",
-    "nivel": 8,
-    "tipo": "conhecimento",
-    "pista": "Corpo humano",
-    "pergunta": "Que órgão produz insulina?",
-    "resposta": "Pâncreas"
-  },
-  {
-    "id": "QV-L002-081",
-    "faixa": "14+",
-    "nivel": 8,
-    "tipo": "conhecimento",
-    "pista": "Cinema",
-    "pergunta": "Que filme de 1993 apresenta um parque com dinossauros clonados?",
-    "resposta": "Jurassic Park"
-  },
-  {
-    "id": "QV-L002-082",
-    "faixa": "14+",
-    "nivel": 8,
-    "tipo": "raciocinio",
-    "pista": "Raciocínio",
-    "pergunta": "Se duas pessoas pintam duas paredes em duas horas, mantendo o ritmo individual, quanto tempo demoram quatro pessoas a pintar quatro paredes?",
-    "resposta": "Duas horas"
-  },
-  {
-    "id": "QV-L002-083",
-    "faixa": "14+",
-    "nivel": 8,
-    "tipo": "raciocinio",
-    "pista": "Rasteiras",
-    "pergunta": "Um barco tem uma escada de corda com degraus de 20 cm. A maré sobe 60 cm. Quantos degraus ficam submersos a mais?",
-    "resposta": "Nenhum, a escada sobe com o barco"
-  },
-  {
-    "id": "QV-L002-084",
-    "faixa": "14+",
-    "nivel": 8,
-    "tipo": "raciocinio",
-    "pista": "Jogos de palavras",
-    "pergunta": "Qual destas palavras de quatro letras forma uma palavra de cinco letras ao acrescentar S no fim: «casa» ou «sol»?",
-    "resposta": "Casa (casas)"
-  },
-  {
-    "id": "QV-L002-085",
-    "faixa": "14+",
-    "nivel": 9,
-    "tipo": "conhecimento",
-    "pista": "Natureza",
-    "pergunta": "Que animal constrói barragens em rios com ramos e troncos?",
-    "resposta": "Castor"
-  },
-  {
-    "id": "QV-L002-086",
-    "faixa": "14+",
-    "nivel": 9,
-    "tipo": "conhecimento",
-    "pista": "História de Portugal",
-    "pergunta": "Em que cidade ocorreu a Expo 98?",
-    "resposta": "Lisboa"
-  },
-  {
-    "id": "QV-L002-087",
-    "faixa": "14+",
-    "nivel": 9,
-    "tipo": "conhecimento",
-    "pista": "Ciência",
-    "pergunta": "Como se chama a passagem do estado líquido ao gasoso na superfície de um líquido?",
-    "resposta": "Evaporação"
-  },
-  {
-    "id": "QV-L002-088",
-    "faixa": "14+",
-    "nivel": 9,
-    "tipo": "conhecimento",
-    "pista": "Literatura",
-    "pergunta": "Quem criou a personagem Sherlock Holmes?",
-    "resposta": "Arthur Conan Doyle"
-  },
-  {
-    "id": "QV-L002-089",
-    "faixa": "14+",
-    "nivel": 9,
-    "tipo": "conhecimento",
-    "pista": "Geografia",
-    "pergunta": "Que cordilheira separa tradicionalmente a Europa da Ásia na Rússia?",
-    "resposta": "Montes Urais"
-  },
-  {
-    "id": "QV-L002-090",
-    "faixa": "14+",
-    "nivel": 9,
-    "tipo": "raciocinio",
-    "pista": "Lógica",
-    "pergunta": "Uma pessoa está em quinto numa fila e ultrapassa a pessoa imediatamente à sua frente. Em que lugar fica?",
-    "resposta": "Quarto"
-  },
-  {
-    "id": "QV-L002-091",
-    "faixa": "14+",
-    "nivel": 9,
-    "tipo": "raciocinio",
-    "pista": "Desafios numéricos",
-    "pergunta": "Uma pizza é cortada em oito fatias iguais. Se comeres três oitavos, que fração sobra?",
-    "resposta": "Cinco oitavos"
-  },
-  {
-    "id": "QV-L002-092",
-    "faixa": "14+",
-    "nivel": 9,
-    "tipo": "raciocinio",
-    "pista": "Mistérios do tempo",
-    "pergunta": "Um relógio adianta 5 minutos por hora. Depois de 4 horas reais, quantos minutos terá adiantado?",
-    "resposta": "20 minutos"
-  },
-  {
-    "id": "QV-L002-093",
-    "faixa": "14+",
-    "nivel": 10,
-    "tipo": "conhecimento",
-    "pista": "Gastronomia",
+    "pista": "Sabores e tradições",
     "pergunta": "Que fruto é usado para produzir sidra tradicional?",
     "resposta": "Maçã"
   },
   {
-    "id": "QV-L002-094",
+    "id": "QV100-087",
     "faixa": "14+",
-    "nivel": 10,
+    "nivel": 7,
     "tipo": "conhecimento",
-    "pista": "Espaço",
-    "pergunta": "Que planeta é conhecido pelos seus anéis mais visíveis?",
-    "resposta": "Saturno"
+    "pista": "Sabores e tradições",
+    "pergunta": "Que especiaria dá tradicionalmente cor amarela à paelha?",
+    "resposta": "Açafrão"
   },
   {
-    "id": "QV-L002-095",
+    "id": "QV100-088",
     "faixa": "14+",
-    "nivel": 10,
-    "tipo": "conhecimento",
-    "pista": "Música",
-    "pergunta": "Qual é a clave normalmente usada para escrever a melodia de um violino?",
-    "resposta": "Clave de sol"
-  },
-  {
-    "id": "QV-L002-096",
-    "faixa": "14+",
-    "nivel": 10,
-    "tipo": "conhecimento",
-    "pista": "História",
-    "pergunta": "Que navegador liderou a primeira expedição a completar uma circum-navegação, embora tenha morrido antes do fim?",
-    "resposta": "Fernão de Magalhães"
-  },
-  {
-    "id": "QV-L002-097",
-    "faixa": "14+",
-    "nivel": 10,
-    "tipo": "conhecimento",
-    "pista": "Ciência",
-    "pergunta": "Que unidade do SI mede a força?",
-    "resposta": "Newton"
-  },
-  {
-    "id": "QV-L002-098",
-    "faixa": "14+",
-    "nivel": 10,
+    "nivel": 8,
     "tipo": "raciocinio",
-    "pista": "Raciocínio",
-    "pergunta": "Numa família, cada uma de três irmãs tem um irmão. Qual é o número mínimo de filhos?",
+    "pista": "Sabores e tradições",
+    "pergunta": "Uma receita para quatro pessoas usa oito ovos. Quantos para duas pessoas?",
     "resposta": "Quatro"
   },
   {
-    "id": "QV-L002-099",
+    "id": "QV100-089",
     "faixa": "14+",
-    "nivel": 10,
+    "nivel": 9,
     "tipo": "raciocinio",
-    "pista": "Rasteiras",
-    "pergunta": "Tens dez peixes num aquário e dois morrem. Quantos peixes permanecem no aquário, se ninguém os retirar?",
-    "resposta": "Dez"
+    "pista": "Sabores e tradições",
+    "pergunta": "Se uma pizza tem oito fatias e comes três, quantas restam?",
+    "resposta": "Cinco"
   },
   {
-    "id": "QV-L002-100",
+    "id": "QV100-090",
     "faixa": "14+",
     "nivel": 10,
     "tipo": "raciocinio",
-    "pista": "Enigmas numéricos",
-    "pergunta": "Que número de dois algarismos tem dezena igual ao dobro da unidade e soma dos algarismos igual a 9?",
-    "resposta": "63"
+    "pista": "Sabores e tradições",
+    "pergunta": "Três pessoas dividem igualmente doze bolachas. Quantas recebe cada uma?",
+    "resposta": "Quatro"
+  },
+  {
+    "id": "QV100-091",
+    "faixa": "14+",
+    "nivel": 1,
+    "tipo": "conhecimento",
+    "pista": "Jogos e enigmas",
+    "pergunta": "Quantos naipes tem um baralho tradicional de 52 cartas?",
+    "resposta": "Quatro"
+  },
+  {
+    "id": "QV100-092",
+    "faixa": "14+",
+    "nivel": 2,
+    "tipo": "conhecimento",
+    "pista": "Jogos e enigmas",
+    "pergunta": "Em que desporto se usa um volante ou pena?",
+    "resposta": "Badminton"
+  },
+  {
+    "id": "QV100-093",
+    "faixa": "14+",
+    "nivel": 3,
+    "tipo": "conhecimento",
+    "pista": "Jogos e enigmas",
+    "pergunta": "Quantos anéis tem o símbolo olímpico?",
+    "resposta": "Cinco"
+  },
+  {
+    "id": "QV100-094",
+    "faixa": "14+",
+    "nivel": 4,
+    "tipo": "conhecimento",
+    "pista": "Jogos e enigmas",
+    "pergunta": "Que desporto se pratica em Wimbledon?",
+    "resposta": "Ténis"
+  },
+  {
+    "id": "QV100-095",
+    "faixa": "14+",
+    "nivel": 5,
+    "tipo": "conhecimento",
+    "pista": "Jogos e enigmas",
+    "pergunta": "Quantos sets se vencem num encontro de ténis à melhor de cinco?",
+    "resposta": "Três"
+  },
+  {
+    "id": "QV100-096",
+    "faixa": "14+",
+    "nivel": 6,
+    "tipo": "conhecimento",
+    "pista": "Jogos e enigmas",
+    "pergunta": "Qual é o único número primo par?",
+    "resposta": "Dois"
+  },
+  {
+    "id": "QV100-097",
+    "faixa": "14+",
+    "nivel": 7,
+    "tipo": "conhecimento",
+    "pista": "Jogos e enigmas",
+    "pergunta": "Quantos graus somam os ângulos internos de um triângulo plano?",
+    "resposta": "180"
+  },
+  {
+    "id": "QV100-098",
+    "faixa": "14+",
+    "nivel": 8,
+    "tipo": "raciocinio",
+    "pista": "Jogos e enigmas",
+    "pergunta": "Se ultrapassas o segundo numa corrida, em que lugar ficas?",
+    "resposta": "Segundo"
+  },
+  {
+    "id": "QV100-099",
+    "faixa": "14+",
+    "nivel": 9,
+    "tipo": "raciocinio",
+    "pista": "Jogos e enigmas",
+    "pergunta": "Quantos meses têm pelo menos 28 dias?",
+    "resposta": "Doze"
+  },
+  {
+    "id": "QV100-100",
+    "faixa": "14+",
+    "nivel": 10,
+    "tipo": "raciocinio",
+    "pista": "Jogos e enigmas",
+    "pergunta": "Um dado equilibrado tem seis faces. Qual é a probabilidade de sair um número par?",
+    "resposta": "Um meio"
   }
 ]
